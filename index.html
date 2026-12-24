@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRC.STORE | Top Up Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">BRC<span>.STORE</span></a>
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#games">Daftar Game</a>
+    <a href="#cara">Cara Top Up</a>
+    <a href="#about">Tentang Kami</a>
+  </nav>
+  <a href="#games" class="nav-button">Top Up</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="small-title">WELCOME TO BRC.STORE</span>
+    <h1>TOP UP GAME<br><span>CEPAT, MUDAH & AMAN</span></h1>
+    <p>Temukan berbagai pilihan game favoritmu dan nikmati pengalaman top up yang mudah hanya di BRC.STORE.</p>
+    <a href="#games" class="primary-button">MULAI TOP UP</a>
+  </div>
+  <div class="hero-logo">BRC<span>.</span></div>
+</section>
+
+<section class="advantages">
+  <div>⚡ <b>Proses Cepat</b><small>Pemesanan praktis</small></div>
+  <div>🔒 <b>Transaksi Aman</b><small>Data pesanan tercatat</small></div>
+  <div>🎮 <b>Banyak Game</b><small>Pilihan game beragam</small></div>
+</section>
+
+<section class="catalog section" id="games">
+  <div class="section-heading">
+    <span class="small-title">OUR COLLECTION</span>
+    <h2>PILIH <span>GAME FAVORITMU</span></h2>
+    <p>Pilih game yang ingin kamu top up.</p>
+  </div>
+
+  <input type="search" id="searchInput" placeholder="Cari nama game...">
+
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">Semua Game</button>
+    <button class="filter-btn" data-category="mobile">Mobile</button>
+    <button class="filter-btn" data-category="pc">PC</button>
+  </div>
+
+  <div class="game-grid" id="gameList">
+
+    <div class="game-card" data-category="mobile" data-currency="Diamonds">
+      <img src="MLBB.jpg" alt="Mobile Legends">
+      <div class="game-info">
+        <h3>Mobile Legends</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Mobile Legends">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Diamonds">
+      <img src="FF.jpg" alt="Free Fire">
+      <div class="game-info">
+        <h3>Free Fire</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Free Fire">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="UC">
+      <img src="PUBG.jpg" alt="PUBG Mobile">
+      <div class="game-info">
+        <h3>PUBG Mobile</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="PUBG Mobile">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Genesis Crystal">
+      <img src="GENSIN.jpg" alt="Genshin Impact">
+      <div class="game-info">
+        <h3>Genshin Impact</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Genshin Impact">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="pc" data-currency="VP">
+      <img src="VALORANT.jpg" alt="Valorant">
+      <div class="game-info">
+        <h3>Valorant</h3><span>PC GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Valorant">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Tokens">
+      <img src="HONOR OF KING.jpg" alt="Honor of Kings">
+      <div class="game-info">
+        <h3>Honor of Kings</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Honor of Kings">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="CP">
+      <img src="CODM.jpg" alt="Call of Duty Mobile">
+      <div class="game-info">
+        <h3>Call of Duty Mobile</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Call of Duty Mobile">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Robux">
+      <img src="ROBLOX.jpg" alt="Roblox">
+      <div class="game-info">
+        <h3>Roblox</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Roblox">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Oneiric Shard">
+      <img src="HSR.jpg" alt="Honkai Star Rail">
+      <div class="game-info">
+        <h3>Honkai Star Rail</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Honkai Star Rail">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Lunite">
+      <img src="WUTHERING.jpg" alt="Wuthering Waves">
+      <div class="game-info">
+        <h3>Wuthering Waves</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Wuthering Waves">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Monochrome">
+      <img src="ZZZ.jpg" alt="Zenless Zone Zero">
+      <div class="game-info">
+        <h3>Zenless Zone Zero</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Zenless Zone Zero">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Wild Cores">
+      <img src="WILDRIFT.jpg" alt="Wild Rift">
+      <div class="game-info">
+        <h3>Wild Rift</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Wild Rift">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Vouchers">
+      <img src="AOV.jpg" alt="Arena of Valor">
+      <div class="game-info">
+        <h3>Arena of Valor</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Arena of Valor">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Gems">
+      <img src="COC.jpg" alt="Clash of Clans">
+      <div class="game-info">
+        <h3>Clash of Clans</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Clash of Clans">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Gems">
+      <img src="CLASHROYALE.jpg" alt="Clash Royale">
+      <div class="game-info">
+        <h3>Clash Royale</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Clash Royale">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Candy">
+      <img src="SAUSAGEMAN.jpg" alt="Sausage Man">
+      <div class="game-info">
+        <h3>Sausage Man</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Sausage Man">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Gems">
+      <img src="STUMBLEGUYS.jpg" alt="Stumble Guys">
+      <div class="game-info">
+        <h3>Stumble Guys</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Stumble Guys">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="pc" data-currency="PB Cash">
+      <img src="POINTBLANK.jpg" alt="Point Blank">
+      <div class="game-info">
+        <h3>Point Blank</h3><span>PC GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Point Blank">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Credits">
+      <img src="LIFEAFTER.jpg" alt="LifeAfter">
+      <div class="game-info">
+        <h3>LifeAfter</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="LifeAfter">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="Big Cat Coins">
+      <img src="RAGNAROK.jpg" alt="Ragnarok M">
+      <div class="game-info">
+        <h3>Ragnarok M</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Ragnarok M">Top Up Sekarang</button>
+      </div>
+    </div>
+
+    <div class="game-card" data-category="mobile" data-currency="RC">
+      <img src="UNDAWN.jpg" alt="Undawn">
+      <div class="game-info">
+        <h3>Undawn</h3><span>MOBILE GAME</span>
+        <p>Mulai Rp2.000</p>
+        <button class="topup-button" data-game="Undawn">Top Up Sekarang</button>
+      </div>
+    </div>
+
+  </div>
+  <p id="emptyMessage">Game tidak ditemukan.</p>
+</section>
+
+<section class="how-to section" id="cara">
+  <div class="section-heading">
+    <span class="small-title">SIMPLE PROCESS</span>
+    <h2>CARA <span>TOP UP</span></h2>
+    <p>Ikuti tiga langkah mudah berikut.</p>
+  </div>
+  <div class="steps">
+    <div class="step-card">
+      <h2>01</h2><h3>Pilih Game</h3>
+      <p>Pilih game favorit yang tersedia.</p>
+    </div>
+    <div class="step-card">
+      <h2>02</h2><h3>Isi Data</h3>
+      <p>Masukkan User ID dan pilih nominal.</p>
+    </div>
+    <div class="step-card">
+      <h2>03</h2><h3>Pembayaran</h3>
+      <p>Pilih metode pembayaran yang tersedia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div>
+    <span class="small-title">ABOUT US</span>
+    <h2>TENTANG <span>BRC.STORE</span></h2>
+    <p>BRC.STORE merupakan website toko online bertema top up game yang dibuat untuk memudahkan pengguna mencari game, memilih nominal, dan melakukan simulasi pemesanan secara online.</p>
+  </div>
+  <div class="about-mark">BRC<span>.</span></div>
+</section>
+
+<footer>
+  <a href="#" class="logo">BRC<span>.STORE</span></a>
+  <p>Website Top Up Game</p>
+  <p>© 2026 BRC.STORE. All Rights Reserved.</p>
+</footer>
+
+<!-- MODAL PEMESANAN -->
+<div class="modal" id="topupModal">
+  <div class="modal-content">
+    <button class="close-modal" id="closeModal">&times;</button>
+    <span class="small-title">ORDER GAME</span>
+    <h2>FORM <span>TOP UP</span></h2>
+    <p class="selected-game">Game: <b id="gameName">-</b></p>
+
+    <form id="topupForm">
+      <label>User ID</label>
+      <input type="text" id="userId" placeholder="Masukkan User ID" required>
+
+      <label>Server ID (jika diperlukan)</label>
+      <input type="text" id="serverId" placeholder="Masukkan Server ID">
+
+      <label>Pilih Nominal</label>
+      <select id="nominal" required>
+        <option value="">-- Pilih Nominal --</option>
+      </select>
+
+      <div class="price-total">
+        Total Harga: <b id="totalPrice">Rp0</b>
+      </div>
+
+      <label>Metode Pembayaran</label>
+      <select id="payment" required>
+        <option value="">-- Pilih Pembayaran --</option>
+        <option>DANA</option>
+        <option>GoPay</option>
+        <option>OVO</option>
+        <option>QRIS</option>
+      </select>
+
+      <button type="submit" class="primary-button submit-button">BUAT PESANAN</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
